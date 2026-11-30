@@ -1,14 +1,14 @@
 ---
 type: reference
 audience: Authors and maintainers familiar with Antigravity and Git
-version: 0.5.0
+version: 0.6.0
 ---
 # Antigravity integration
 
 Writing Method ships a native Antigravity plugin manifest at
 `.antigravity-plugin/plugin.json` and bundles the shared
 [Antigravity adapter](../shared/platform/antigravity.md) from Method Core.
-It exposes all 30 writing, story, and shared support skills, and coexists
+It exposes all 31 writing, story, and shared support skills, and coexists
 cleanly alongside [Engineering Method](https://github.com/phense/engineering-method).
 
 ## Install for Antigravity CLI, App, and IDE
