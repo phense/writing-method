@@ -42,3 +42,10 @@ This inventory records implemented, changed, and historically removed capabiliti
 - Status: available
 - Summary: One rule file lists the patterns by which readers recognize machine-written text, the reasons, what to write instead and the scope by writing mode. Every documentation, didactic, video-script and story skill refers to it; a short standalone text loads human-prose-drafting. Carried by skills; produced text is not measured.
 - Related backlog: `WM-005`
+
+<!-- engineering-method:feature {"schema_version":1,"id":"F-007","name":"Agent-system consolidation (shared support)","summary":"Bundled from Method Core 0.2.0: single agent loop policy, consolidating-agents skill with read-only agent-inventory scanner, C0/C1 evaluation baseline and one-change-at-a-time folding into skills, tools and domain knowledge. Unscripted routing on Claude 3 of 3; Codex not run.","status":"available","related_backlog_ids":["WM-006"],"updated_at":"2026-11-30T10:55:39Z"} -->
+## `F-007` Agent-system consolidation (shared support)
+
+- Status: available
+- Summary: Bundled from Method Core 0.2.0: single agent loop policy, consolidating-agents skill with read-only agent-inventory scanner, C0/C1 evaluation baseline and one-change-at-a-time folding into skills, tools and domain knowledge. Unscripted routing on Claude 3 of 3; Codex not run.
+- Related backlog: `WM-006`

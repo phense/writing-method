@@ -1,7 +1,7 @@
 ---
 type: reference
 audience: Authors and maintainers familiar with Antigravity and Git
-version: 0.5.0
+version: 0.6.0
 ---
 # Antigravity integration
 
