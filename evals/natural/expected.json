@@ -108,5 +108,13 @@
       "story-voice-review",
       "story-video-scripting"
     ]
+  },
+  "agent-consolidation": {
+    "any": [
+      "consolidating-agents"
+    ],
+    "prohibited": [
+      "dispatching-parallel-agents"
+    ]
   }
 }

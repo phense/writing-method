@@ -16,7 +16,7 @@ FORM={'presentation-video-production','presentation-video-review'}
 # The story family (WM-003, experimental). tests/test_writing_mode.py checks its separation from the reader family.
 STORY={'story-bootstrap','story-worldbuilding','story-characters','story-architecture','story-drafting','story-canon-review','story-craft-research','story-voice-review','story-video-scripting'}
 WRITING=READER|STORY|FORM
-SHARED={'project-backlog','verification-before-completion','dispatching-parallel-agents','using-git-worktrees','requesting-code-review','receiving-code-review','playbook-authoring','playbook-review'}
+SHARED={'project-backlog','verification-before-completion','dispatching-parallel-agents','using-git-worktrees','requesting-code-review','receiving-code-review','playbook-authoring','playbook-review','consolidating-agents'}
 
 class WritingContracts(unittest.TestCase):
     def test_exact_owned_and_shared_inventory_and_resource_validation(self):

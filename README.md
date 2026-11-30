@@ -7,7 +7,7 @@ version: 0.5.0
 
 Writing Method provides reader-oriented writing, documentation planning, review, local PDF delivery and narrated tutorial videos for Claude, Codex, OpenCode and Antigravity. A separate, experimental family of skills supports story writing; see [Story writing (experimental)](#story-writing-experimental). Install it on its own or alongside [Engineering Method](https://github.com/phense/engineering-method). Both bundle shared support from [Method Core](https://github.com/phense/method-core); no sibling checkout is needed at runtime.
 
-The three repositories remain under `phense`, share the `agent-methods` topic and have independent Issues and pull requests. Report a writing behavior here, an engineering behavior in Engineering Method, and shared adapter/state/playbook behavior in Method Core.
+The three repositories remain under `phense`, share the `agent-methods` topic and have independent Issues and pull requests. Report a writing behavior here, an engineering behavior in Engineering Method, and shared adapter/state/playbook behavior in Method Core. Shared support also includes `consolidating-agents`, which folds a system of separate agents into one main agent with skills, tools and domain knowledge under Core's [single agent loop policy](shared/policies/single-agent-loop.md).
 
 ## Writing rule #1: natural prose
 
